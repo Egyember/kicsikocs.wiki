@@ -5,5 +5,5 @@ A cliens küldi a szervernek az utasitásokat a következő formátumban:
 | ------------ | ---------- | ---------------- | ------- |
 | szög (0-180) | ;          | f ↑  b ↓  s stop | \r\n    |
 
-[x] cliens 
-[] szerver (csak a szöget tudja)
+- [x] cliens 
+- [ ] szerver (csak a szöget tudja)
